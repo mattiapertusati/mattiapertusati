@@ -1,50 +1,23 @@
-# Hi, I'm Mattia 👋
+### Hi, I'm Mattia Pertusati — Aspiring SOC Analyst (Blue Team)
 
-Security professional transitioning into Blue Team and 
-Cloud Security. Offensive security background with 9+ 
-HTB machines pwned — I use that attacker mindset to 
-build better defenses.
+1st-year **ITS ICT Cybersecurity / SOC Analyst** student based in Turin, Italy.  
+Focused on **SIEM engineering, log analysis, networking fundamentals, and threat hunting**, backed by hands-on offensive labs to better understand attacker TTPs.
 
 ---
 
-## 🎯 Focus Areas
-- Blue Team Operations & Threat Detection
-- Cloud Security (AWS / Azure)
-- Active Directory Security & Hardening
-- SIEM & Log Analysis
-- Incident Response
+### Core Stack & Lab Experience
+- **SIEM & Telemetry:** Splunk, Sysmon, Windows Event Logs, Threat Hunting queries
+- **Networking:** TCP/IP, VLANs, OSPF, Wireshark, Cisco Packet Tracer (CCNA 200-301 study path)
+- **Systems & Infrastructure:** Windows Server 2022 (Active Directory), Linux administration, VirtualBox homelabs
+- **Scripting & Automation:** Python (parsing, heuristic decoding, task automation)
+- **Security Practice:** TryHackMe (Advent of Cyber 2026), HackTheBox (offensive-to-defensive analysis)
 
----
+### Featured Projects
+- **[splunk-sysmon-soc-lab](https://github.com/mattiapertusati/splunk-sysmon-soc-lab)** — End-to-end SIEM & Threat Hunting lab with Splunk and Sysmon.
+- **[active-directory-lab](https://github.com/mattiapertusati/active-directory-lab)** — Local Windows Server 2022 AD environment for simulating and detecting attacks.
+- **[cybernetic-ctf-decoder](https://github.com/mattiapertusati/cybernetic-ctf-decoder)** — Python tool for multi-layered automated decoding.
+- **[security-writeups](https://github.com/mattiapertusati/security-writeups)** — HackTheBox and TryHackMe write-ups with MITRE ATT&CK mapping and defensive takeaways.
 
-## 🛠️ Tools & Technologies
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kali-linux&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-214478?style=flat)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
-
----
-
-## 📊 Platforms
-- 🟩 HackTheBox: https://profile.hackthebox.com/profile/019d7d36-62ea-7268-b577-76c47e3c775c
-- 🟦 TryHackMe: https://tryhackme.com/p/mattiapertusati
----
-
-## 📌 Current Goals
-- [x] First HTB machine pwned — Cap ✅
-- [x] Second HTB machine pwned — Vaccine ✅  
-- [x] Third HTB machine pwned — Fawn ✅
-- [x] Solve 50 HTB machines (7/50)
-- [ ] Complete Security+ certification
-- [ ] First Bug Bounty report
-
----
-
-## 📫 Contact
-- LinkedIn: https://www.linkedin.com/in/mattia-pertusati-0516a33a4?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
-- Email: mattiapertusati@gmail.com
-  
+### Connect
+- **LinkedIn:** [Mattia Pertusati](https://www.linkedin.com/in/mattiapertusati/)
+- **Location:** Turin, Italy
